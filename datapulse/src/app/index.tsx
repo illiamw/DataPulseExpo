@@ -7,7 +7,8 @@ import {
   Pressable,
   ScrollView,
   useWindowDimensions,
-  useColorScheme
+  useColorScheme,
+  Linking
 } from "react-native";
 
 import { useRouter } from "expo-router";
@@ -181,6 +182,74 @@ export default function Industrial() {
             </View>
 
           </Pressable>
+
+          <Pressable
+            style={({ pressed }) => [
+              styles.card,
+              pressed && styles.cardPressed,
+            ]}
+            onPress={() => Linking.openURL('https://sentia.falw.top/')}
+          >
+
+            {/* ÍCONE */}
+
+            <View style={styles.iconContainer}>
+
+              <Text style={styles.icon}>
+                🧠
+              </Text>
+
+            </View>
+
+
+            {/* CONTEÚDO */}
+
+            <View style={styles.cardContent}>
+
+              <View style={styles.cardHeader}>
+
+                <Text style={styles.cardTitle}>
+                  SentIA
+                </Text>
+
+
+                <View style={styles.statusBadge}>
+
+                  <Text style={styles.statusText}>
+                    LLM • PROMPT • OPS
+                  </Text>
+
+                </View>
+
+              </View>
+
+
+              <Text style={styles.cardDescription}>
+                O SentIA é uma aplicação para registrar sessões por áudio e acompanhar a
+preparação de um relatório. O aplicativo permite gravar uma sessão ou selecionar
+um arquivo existente, envia o áudio para uma API de processamento e exibe o
+progresso da transcrição, da análise de sentimento e da sumarização.
+              </Text>
+
+
+              <View style={styles.cardFooter}>
+
+                <Text style={styles.cardAction}>
+                  Acessar aplicação
+                </Text>
+
+
+                <Text style={styles.arrow}>
+                  →
+                </Text>
+
+              </View>
+
+            </View>
+
+          </Pressable>
+
+          
 
 
           {/* =============================================== */}

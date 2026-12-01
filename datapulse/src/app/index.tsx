@@ -198,6 +198,7 @@ export default function Industrial() {
               <Text style={styles.icon}>
                 🧠
               </Text>
+              
 
             </View>
 
@@ -214,6 +215,7 @@ export default function Industrial() {
 
 
                 <View style={styles.statusBadge}>
+                  
 
                   <Text style={styles.statusText}>
                     LLM • PROMPT • OPS
@@ -227,8 +229,7 @@ export default function Industrial() {
               <Text style={styles.cardDescription}>
                 O SentIA é uma aplicação para registrar sessões por áudio e acompanhar a
 preparação de um relatório. O aplicativo permite gravar uma sessão ou selecionar
-um arquivo existente, envia o áudio para uma API de processamento e exibe o
-progresso da transcrição, da análise de sentimento e da sumarização.
+um arquivo existente, gerando a transcrição, análise de sentimento e a sumarização.
               </Text>
 
 

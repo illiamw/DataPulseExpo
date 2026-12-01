@@ -536,7 +536,7 @@ const themeStyles = {
       fontSize: 14,
       lineHeight: 22,
       marginTop: 12,
-      maxWidth: 550,
+      maxWidth: 650,
     },
 
     // CARD FOOTER
@@ -805,7 +805,7 @@ const themeStyles = {
       fontSize: 14,
       lineHeight: 22,
       marginTop: 12,
-      maxWidth: 550,
+      maxWidth: 650,
     },
 
     // CARD FOOTER

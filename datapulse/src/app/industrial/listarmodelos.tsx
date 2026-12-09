@@ -151,7 +151,7 @@ export default function ListarModelos() {
           </View>
 
           <Text style={styles.errorTitle}>
-            Não foi possível carregar os modelos
+            Não foi possível carregar os modelos - {API_URL}
           </Text>
 
           <Text style={styles.errorText}>

@@ -149,7 +149,7 @@ export default function NavCustom({
             icon="⚉"
             title="Airflow"
             description="Orquestração de fluxos de trabalho."
-            onPress={() => Linking.openURL('https://airflow-app.falw.top/')}
+            onPress={() => Linking.openURL(""+process.env.Airflow_URL)}
           />
 
           <NavigationItem

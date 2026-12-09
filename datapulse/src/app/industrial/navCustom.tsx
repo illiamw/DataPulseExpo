@@ -10,6 +10,8 @@ import {
 } from 'react-native';
 import { useRouter } from 'expo-router';
 
+const AIRFLOW_URL = process.env.Airflow_URL;
+
 type NavCustomProps = {
   navExpand: boolean;
   setNavExpand: React.Dispatch<React.SetStateAction<boolean>>;
@@ -149,7 +151,7 @@ export default function NavCustom({
             icon="⚉"
             title="Airflow"
             description="Orquestração de fluxos de trabalho."
-            onPress={() => Linking.openURL(""+process.env.Airflow_URL)}
+            onPress={() => Linking.openURL("https://airflow-app.falw.top/")}
           />
 
           <NavigationItem

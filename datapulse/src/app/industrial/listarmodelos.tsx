@@ -94,7 +94,7 @@ export default function ListarModelos() {
 
   const abrirExperimentos = async () => {
     try {
-      await Linking.openURL(MLFLOW_URL);
+      await Linking.openURL("https://mlflow.falw.top/#/experiments");
     } catch (err) {
       console.error('Erro ao abrir MLflow:', err);
     }

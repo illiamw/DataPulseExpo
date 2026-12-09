@@ -332,7 +332,7 @@ export default function TreinoModelo() {
         JSON.stringify(payload, null, 2)
       );
 
-      const response = await fetch(URL_FAST_API, {
+      const response = await fetch(URL_PREDICT, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

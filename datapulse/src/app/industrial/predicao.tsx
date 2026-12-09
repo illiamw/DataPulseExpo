@@ -29,11 +29,8 @@ interface RenderInputOptions {
   options?: string[];
 }
 
-const URL_MODELS =
-  'https://api.falw.top/models';
-
-const URL_PREDICT =
-  'https://api.falw.top/predict';
+const URL_PREDICT = process.env.EXPO_PUBLIC_API_URL + "predict";
+const URL_MODELS = process.env.EXPO_PUBLIC_API_URL + "models";
 
 interface Model {
   model_id: string;

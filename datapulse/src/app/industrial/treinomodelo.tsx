@@ -15,7 +15,8 @@ import {
 import TextInputCustom from '@/components/ui/TextInputCustom';
 import ButtonCustom from '@/components/ui/ButtonCustom';
 
-const URL_FAST_API = 'https://api.falw.top/experiment';
+
+const URL_PREDICT = process.env.EXPO_PUBLIC_API_URL + "experiment";
 
 type ModelName =
   | 'GaussianNB'

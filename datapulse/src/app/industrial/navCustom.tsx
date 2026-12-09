@@ -5,7 +5,8 @@ import {
   Text,
   View,
   useWindowDimensions,
-  useColorScheme
+  useColorScheme,
+  Linking
 } from 'react-native';
 import { useRouter } from 'expo-router';
 
@@ -142,6 +143,13 @@ export default function NavCustom({
             title="Sobre os dados e modelos"
             description="Conheça os dados, modelos e arquitetura do DataPulse."
             onPress={handleAbout}
+          />
+
+          <NavigationItem
+            icon="⚉"
+            title="Airflow"
+            description="Orquestração de fluxos de trabalho."
+            onPress={() => Linking.openURL('http://airflow-app.falw.top/')}
           />
 
           <NavigationItem

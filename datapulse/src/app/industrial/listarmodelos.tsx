@@ -14,8 +14,10 @@ import {
 
 import ButtonCustom from '@/components/ui/ButtonCustom';
 
-const API_URL = 'https://api.falw.top/models';
-const MLFLOW_URL = 'https://mlflow.falw.top/#/experiments';
+
+
+const API_URL = process.env.EXPO_PUBLIC_API_URL + "models";
+const MLFLOW_URL = process.env.MLFLOW_URL;
 
 interface Model {
   model_id: string;
